@@ -4,5 +4,5 @@ test_cases:
     QX50_DOWNSTREAM_OXYGEN_SNS_V: 0
   response: 7E80462111A00
 - expected_values:
-    QX50_DOWNSTREAM_OXYGEN_SNS_V: 0.71
-  response: 7E80462111A47
+    QX50_DOWNSTREAM_OXYGEN_SNS_V: 0.89
+  response: 7E80462111A59
