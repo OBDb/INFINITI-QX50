@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.221117|din=C0,dout=81
 test_cases:
 - expected_values:
-    QX50_LOAD_1117: 16.86275
-  response: 7E8046211172B
+    QX50_LOAD_1117: 8.62745
+  response: '7E80462111716'
 - expected_values:
-    QX50_LOAD_1117: 18.03922
-  response: 7E8046211172E
-- expected_values:
-    QX50_LOAD_1117: 31.76471
-  response: '7E80462111751'
+    QX50_LOAD_1117: 51.76471
+  response: '7E80462111784'

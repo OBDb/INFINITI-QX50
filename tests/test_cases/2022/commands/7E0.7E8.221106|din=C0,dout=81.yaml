@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.221106|din=C0,dout=81
 test_cases:
 - expected_values:
+    QX50_IAT_1106: 11
+  response: 7E8046211063D
+- expected_values:
     QX50_IAT_1106: 12
   response: 7E8046211063E
 - expected_values:
     QX50_IAT_1106: 14
   response: '7E80462110640'
+- expected_values:
+    QX50_IAT_1106: 15
+  response: '7E80462110641'
+- expected_values:
+    QX50_IAT_1106: 16
+  response: '7E80462110642'
+- expected_values:
+    QX50_IAT_1106: 17
+  response: '7E80462110643'
+- expected_values:
+    QX50_IAT_1106: 18
+  response: '7E80462110644'

@@ -4,8 +4,5 @@ test_cases:
     QX50_ECT_1101: 22
   response: '7E80462110148'
 - expected_values:
-    QX50_ECT_1101: 37
-  response: '7E80462110157'
-- expected_values:
-    QX50_ECT_1101: 41
-  response: 7E8046211015B
+    QX50_ECT_1101: 82
+  response: '7E80462110184'
