@@ -7,8 +7,20 @@ test_cases:
     QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 0.77
   response: 7E80562120E009A
 - expected_values:
+    QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.04
+  response: 7E80562120E00D0
+- expected_values:
+    QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.15
+  response: 7E80562120E00E6
+- expected_values:
+    QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.26
+  response: 7E80562120E00FC
+- expected_values:
     QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.34
   response: 7E80562120E010C
 - expected_values:
     QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.38
   response: 7E80562120E0114
+- expected_values:
+    QX50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.7
+  response: 7E80562120E0154

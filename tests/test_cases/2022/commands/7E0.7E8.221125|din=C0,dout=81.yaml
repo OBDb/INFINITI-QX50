@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221125|din=C0,dout=81
 test_cases:
 - expected_values:
+    QX50_LTFT_B1_1125: 2
+  response: '7E80462112566'
+- expected_values:
     QX50_LTFT_B1_1125: 3
   response: '7E80462112567'
 - expected_values:
@@ -12,3 +15,6 @@ test_cases:
 - expected_values:
     QX50_LTFT_B1_1125: 10
   response: 7E8046211256E
+- expected_values:
+    QX50_LTFT_B1_1125: 11
+  response: 7E8046211256F

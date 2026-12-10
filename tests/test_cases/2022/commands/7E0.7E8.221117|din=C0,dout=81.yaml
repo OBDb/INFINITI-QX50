@@ -4,5 +4,5 @@ test_cases:
     QX50_LOAD_1117: 8.62745
   response: '7E80462111716'
 - expected_values:
-    QX50_LOAD_1117: 51.76471
-  response: '7E80462111784'
+    QX50_LOAD_1117: 60.39216
+  response: 7E8046211179A
