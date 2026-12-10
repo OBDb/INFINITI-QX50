@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     QX50_7E0_1102_RAW: 0
   response: '7E80462110200'
+- expected_values:
+    QX50_7E0_1102_RAW: 7
+  response: '7E80462110207'
+- expected_values:
+    QX50_7E0_1102_RAW: 9
+  response: '7E80462110209'
+- expected_values:
+    QX50_7E0_1102_RAW: 20
+  response: '7E80462110214'
+- expected_values:
+    QX50_7E0_1102_RAW: 26
+  response: 7E8046211021A
+- expected_values:
+    QX50_7E0_1102_RAW: 43
+  response: 7E8046211022B
+- expected_values:
+    QX50_7E0_1102_RAW: 45
+  response: 7E8046211022D
