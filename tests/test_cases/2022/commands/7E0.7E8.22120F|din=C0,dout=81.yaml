@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22120F|din=C0,dout=81
+test_cases:
+- expected_values:
+    QX50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.82
+  response: 7E80562120F00A4
+- expected_values:
+    QX50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.83
+  response: 7E80562120F00A6
+- expected_values:
+    QX50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.055
+  response: 7E80562120F00D3
